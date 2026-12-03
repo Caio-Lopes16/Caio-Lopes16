@@ -7,7 +7,7 @@
 ### **About me:**
 
 - 🧑🏻‍💻 Analista na [_Microwork Softwares_](https://www.microwork.inf.br/)
-- 🎓 Cursando ADS na Fatec | 5ºSM.
+- 🎓 Formado em ADS na Fatec.
 - 📕 Inglês na CNA
 
 <br>
